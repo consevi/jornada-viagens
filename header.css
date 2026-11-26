@@ -35,8 +35,42 @@ nav {
     list-style: none;
 }
 
+.list-links li {
+    margin: 16px 0;
+}
+
 .list-links li a {
     color: var(--text-secondary-color);
     text-decoration: none;
+    font-size: 24px;
+    font-weight: var(--text-weight);
+}
+
+@media  screen and (min-width: 768px) {
+    .navegation-menu {
+        margin: 0;
+        width: 467px;
+
+        font-size: ;
+    }
+
+    .navegation-menu label {
+        display: none;
+    }
+
+    .navegation-menu ul {
+        display: flex;
+        align-items: center;
+        padding: 0;
+        justify-content: space-between;
+    }
+
+    .navegation-menu nav {
+        display: block;
+    }
+
+    .navegation-menu li {
+        margin: 0;
+    }
 }
 
