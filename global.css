@@ -77,14 +77,16 @@ body {
     padding: 0;
 }
 
-.button:hover {
-    background-color: var(--primary-color);
-}
-
 @media screem and (min-width: 768px) {
     .section-title h2 {
         font-size: 32px;
     }
 }
+
+@media screen and (min-width: 1024px) {
+    .button:hover {
+        background-color: var(--primary-color);
+    }
+}   
 
 
