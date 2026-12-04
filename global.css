@@ -77,6 +77,11 @@ body {
     padding: 0;
 }
 
+.destinos,
+.preferencias {
+    padding: 60px 0 0;
+}
+
 @media screem and (min-width: 768px) {
     .section-title h2 {
         font-size: 32px;
