@@ -34,18 +34,16 @@
     background-color: transparent;
     padding: 0 20px;
     position: static;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
-.item header h4 {
-    font-size: 26px;
-    font-weight: var(--menu-weight);
+.item h4 {
+    margin-bottom: 0;
 }
 
 .item p {
-    font-size: 22px;
     text-align: left;
-    padding-bottom: 15px ;
+    padding-bottom: 20px ;
     padding-left: 20px;
 }
 
