@@ -76,7 +76,7 @@
     }
 }
 
-@media screen and (min-width: 1024px) {
+@media screen and (min-width: 1440px) {
     .destination-items {
         flex-direction: row;
         padding: 0 140px;
