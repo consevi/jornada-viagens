@@ -82,6 +82,16 @@ body {
     padding: 60px 0 0;
 }
 
+.contain-title {
+    font-size: 28px;
+    font-weight: var(--title-weight);
+}
+
+.content-text {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
 @media screem and (min-width: 768px) {
     .section-title h2 {
         font-size: 32px;

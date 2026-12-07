@@ -26,10 +26,8 @@
     justify-content: center;
     gap: 5px;
 
-    font-size: 28px;
     color: var(--background-terciary-color);
     text-decoration: none;
-    font-weight: var(--title-weight);
 }
 
 .preferencias-cards a img {
