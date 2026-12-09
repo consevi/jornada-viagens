@@ -1,8 +1,7 @@
-.preferencia {  
+.preferencia {
     display: flex;
-    align-items: center;
     flex-direction: column;
-    justify-items: center;
+    align-items: center;
     gap: 30px;
 }
 

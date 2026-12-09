@@ -2,10 +2,6 @@
     box-sizing: border-box;
 }
 
-.destinos {
-    padding: 60px 0 0;
-}
-
 .destination-items {
     display: flex;
     align-items: center;
