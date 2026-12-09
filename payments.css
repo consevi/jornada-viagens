@@ -34,3 +34,30 @@
     grid-column: span 2;
 }
 
+
+@media screen and (min-width: 768px) {
+    .payments {
+        padding: 0 32px;
+    }
+
+    .image-bag {
+        background: url(assets/gallery1-tablet.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 280px;
+    }
+
+    .image-passport {
+        background: url(assets/gallery2-tablet.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 280px;
+    }
+
+    .image-person {
+        background: url(assets/gallery3-tablet.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        height: 200px;
+    }
+}
