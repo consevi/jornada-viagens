@@ -1,0 +1,70 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.testimony-container {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 32px;
+}
+
+.testimony-container article {
+    padding: 20px 20px 0;
+    background-color: var(--text-quaternary-color);
+    border-radius: 15px;
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.profile-content img {
+    width: 80px;
+    height: 80px;
+}
+
+.rating {
+    font-size: 22px;
+    color: var(--secondary-color);
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.name h4 {
+    font-size: 18px;
+}
+
+.testimony header {
+    background-color: var(--text-quaternary-color);
+    border-radius: 15px;
+    margin: 0;
+}
+
+.testimony header p {
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    font-size: 20px;
+}
+
+@media screen and (min-width: 768px) {
+    .testimony header p {
+        margin-left: -40px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .testimony-container {
+        flex-direction: row;
+    }
+    .testimony header p {
+        margin-left: -120px;
+    }
+}
