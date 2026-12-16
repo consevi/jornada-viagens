@@ -1,25 +1,25 @@
 @font-face {
-    font-family: "Montserrat";
-    src: url(fonts/Montserrat-VariableFont_wght.ttf);
-    font-style: normal;
-    font-display: swap;
+  font-family: "Montserrat";
+  src: url(fonts/Montserrat-VariableFont_wght.ttf);
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
-    --primary-color: #8f0101;
-    --secondary-color: #b81515;
+  --primary-color: #8f0101;
+  --secondary-color: #b81515;
 
-    --background-primary-color: #ffffff;
-    --background-secondary-color: #E8E8E8;
-    --background-terciary-color: #000000;
-    --text-quaternary-color: #EAEAEA;
+  --background-primary-color: #ffffff;
+  --background-secondary-color: #e8e8e8;
+  --background-terciary-color: #000000;
+  --text-quaternary-color: #eaeaea;
 
-    --text-primary-color: #222222;
-    --text-secondary-color: #ffffff;
+  --text-primary-color: #222222;
+  --text-secondary-color: #ffffff;
 
-    --title-weight: 500;
-    --text-weight: 400;
-    --menu-weight: 700;
+  --title-weight: 500;
+  --text-weight: 400;
+  --menu-weight: 700;
 }
 
 body,
@@ -33,76 +33,74 @@ input,
 select,
 textarea,
 button {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 h1 {
-    font-family: "Montserrat";
-    font-weight: var(--title-weight);
-    color: var(--primary-color);
+  font-family: "Montserrat";
+  font-weight: var(--title-weight);
+  color: var(--primary-color);
 }
 
 body {
-    font-family: "Montserrat";
-    color: var(--text-primary-color);
-    overflow-x: hidden;
+  font-family: "Montserrat";
+  color: var(--text-primary-color);
+  overflow-x: hidden;
 }
 
 .section-title h2 {
-    font-size: 28px;
-    font-weight: var(--title-weight);
-    margin: 0;
-    text-align: center;
+  font-size: 28px;
+  font-weight: var(--title-weight);
+  margin: 0;
+  text-align: center;
 }
 
 .section-title hr {
-    background-color: var(--secondary-color);
-    width: 150px;
-    height: 4px;
-    border: none;
-    border-radius: 5px;
-    margin: 16px auto 32px auto;
+  background-color: var(--secondary-color);
+  width: 150px;
+  height: 4px;
+  border: none;
+  border-radius: 5px;
+  margin: 16px auto 32px auto;
 }
 
 .button {
-    display: inline-block;
-    width: 280px;
-    height: 64px;
-    text-decoration: none;
-    border-radius: 16px;
-    background-color: var(--secondary-color);
-    color: var(--text-secondary-color);
-    font-size: 20px;
-    line-height: 64px;
-    padding: 0;
+  display: inline-block;
+  width: 280px;
+  height: 64px;
+  text-decoration: none;
+  border-radius: 16px;
+  background-color: var(--secondary-color);
+  color: var(--text-secondary-color);
+  font-size: 20px;
+  line-height: 64px;
+  padding: 0;
 }
 
 .title {
-    padding: 60px 0 0;
+  padding: 60px 0 0;
 }
 
 .contain-title {
-    font-size: 28px;
-    font-weight: var(--title-weight);
+  font-size: 28px;
+  font-weight: var(--title-weight);
 }
 
 .content-text {
-    font-size: 20px;
-    font-weight: var(--text-weight);
+  font-size: 20px;
+  font-weight: var(--text-weight);
 }
 
 @media screem and (min-width: 768px) {
-    .section-title h2 {
-        font-size: 32px;
-    }
+  .section-title h2 {
+    font-size: 32px;
+  }
 }
 
 @media screen and (min-width: 1024px) {
-    .button:hover {
-        background-color: var(--primary-color);
-    }
-}   
-
-
+  .button:hover {
+    background-color: var(--primary-color);
+  }
+}

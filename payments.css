@@ -1,131 +1,128 @@
 .payments {
-    padding: 0 20px;
+  padding: 0 20px;
 }
 
 .image-content {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-    margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 30px;
 }
 
 .image-bag {
-    background: url(assets/gallery1-mobile.png);
-    background-repeat: no-repeat;
-    width: 100%;
-    height: 350px;
-    background-size: contain;
+  background: url(assets/gallery1-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 350px;
+  background-size: contain;
 }
 
 .image-passport {
-    background: url(assets/gallery2-mobile.png);
-    background-repeat: no-repeat;
-    width: 100%;
-    height: 350px;
-    background-size: contain;
+  background: url(assets/gallery2-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 350px;
+  background-size: contain;
 }
 
 .image-person {
-    background: url(assets/gallery3-mobile.png);
-    background-repeat: no-repeat;
-    width: 100%;
-    height: 300px;
-    background-size: contain;
-    grid-column: span 2;
+  background: url(assets/gallery3-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 300px;
+  background-size: contain;
+  grid-column: span 2;
 }
-
 
 @media screen and (min-width: 768px) {
-    .payments {
-        padding: 0 32px;
-    }
+  .payments {
+    padding: 0 32px;
+  }
 
-    .image-bag {
-        background: url(assets/gallery1-tablet.png);
-        background-repeat: no-repeat;
-        background-size: contain;
-        height: 280px;
-    }
+  .image-bag {
+    background: url(assets/gallery1-tablet.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 280px;
+  }
 
-    .image-passport {
-        background: url(assets/gallery2-tablet.png);
-        background-repeat: no-repeat;
-        background-size: contain;
-        height: 280px;
-    }
+  .image-passport {
+    background: url(assets/gallery2-tablet.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 280px;
+  }
 
-    .image-person {
-        background: url(assets/gallery3-tablet.png);
-        background-repeat: no-repeat;
-        background-size: contain;
-        height: 200px;
-    }
+  .image-person {
+    background: url(assets/gallery3-tablet.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 200px;
+  }
 }
 
-@media screen and (min-width: 1024px ) {
-    .image-content {
-        align-items: center;
-    }
+@media screen and (min-width: 1024px) {
+  .image-content {
+    align-items: center;
+  }
 
-    .payments {
-        padding: 0 32px;
-    } 
+  .payments {
+    padding: 0 32px;
+  }
 
-    .image-bag {
-        background-size: contain;
-        width: 100%;
-        height: 390px;
-    }
+  .image-bag {
+    background-size: contain;
+    width: 100%;
+    height: 390px;
+  }
 
-    .image-passport {
-        background-size: contain;
-        width: 100%;
-        height: 390px;
-    }
+  .image-passport {
+    background-size: contain;
+    width: 100%;
+    height: 390px;
+  }
 
-    .image-person {
-        background-size: contain;
-        width: 100%; 
-        height: 280px;
-    }
+  .image-person {
+    background-size: contain;
+    width: 100%;
+    height: 280px;
+  }
 }
 
 @media screen and (min-width: 1200px) {
+  .payments {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    gap: 30px;
+    padding: 0 60px;
+  }
 
-    .payments {
-        display: grid;
-        grid-template-columns: 1fr 1.5fr;
-        align-items: center;
-        gap: 30px;
-        padding: 0 60px;
-    }
+  .image-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 0;
+  }
 
-    .image-content {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-        margin-top: 0; 
-    }
+  .image-bag,
+  .image-passport {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+  }
 
-    .image-bag,
-    .image-passport {
-        width: 100%;
-        height: 300px;
-        background-size: cover;
-        background-position: center;
-    }
+  .text-content {
+    align-self: start;
+    margin-top: 50px;
+  }
 
-    .text-content {
-        align-self: start;
-        margin-top: 50px;
-    }
-
-
-    .image-person {
-        width: 100%;
-        height: 140px;
-        grid-column: span 2;
-        background-size: cover;
-        background-position: center;
-    }
+  .image-person {
+    width: 100%;
+    height: 140px;
+    grid-column: span 2;
+    background-size: cover;
+    background-position: center;
+  }
 }
