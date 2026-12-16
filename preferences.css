@@ -1,44 +1,42 @@
 .preferencia {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
 }
 
 .preferencias-cards {
-    width: 312px;
-    height: 220px;
-    background-color: var(--background-secondary-color);
-    box-sizing: border-box;
-    padding: 35px 15px;
-    text-align: center;
+  width: 312px;
+  height: 220px;
+  background-color: var(--background-secondary-color);
+  box-sizing: border-box;
+  padding: 35px 15px;
+  text-align: center;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .preferencias-cards a {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
 
-    color: var(--background-terciary-color);
-    text-decoration: none;
+  color: var(--background-terciary-color);
+  text-decoration: none;
 }
 
 .preferencias-cards a img {
-    padding: 12px;
+  padding: 12px;
 }
 
 @media screen and (min-width: 768px) {
-    .preferencia {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+  .preferencia {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
-
-

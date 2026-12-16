@@ -1,108 +1,108 @@
 .offers-cards {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    gap: 24px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .card {
-    color: var(--text-secondary-color);
-    width: 312px;
-    height: 288px;
-    box-sizing: border-box;
-    padding: 12px 6px;
-    border-radius: 16px;
-    text-align: center;
+  color: var(--text-secondary-color);
+  width: 312px;
+  height: 288px;
+  box-sizing: border-box;
+  padding: 12px 6px;
+  border-radius: 16px;
+  text-align: center;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
 }
 
 .card header {
-    display: block;
-    background-color: transparent;
-    position: static;
+  display: block;
+  background-color: transparent;
+  position: static;
 }
 
 .card header p {
-    font-size: 20px;
-    font-weight: var(--text-weight);
+  font-size: 20px;
+  font-weight: var(--text-weight);
 }
 
 .card header h3 {
-    font-size: 40px;
-    margin-top: 8px;
-    font-weight: var(--text-weight);
+  font-size: 40px;
+  margin-top: 8px;
+  font-weight: var(--text-weight);
 }
 
 .card header h3 span {
-    font-size: 32px;
-    margin-top: 24px 0 0;
-    display: inline-block;
+  font-size: 32px;
+  margin-top: 24px 0 0;
+  display: inline-block;
 }
 
 .card footer {
-    position: absolute;
-    bottom: 12px;
-    left: 12px;
-    right: 12px;
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
 }
 
 .japao {
-    background: url(assets/bg-card-japao.jpg);
-    background-size: cover;
+  background: url(assets/bg-card-japao.jpg);
+  background-size: cover;
 }
 
 .miami {
-    background: url(assets/bg-card-san-andreas.jpg);
-    background-size: cover;
+  background: url(assets/bg-card-san-andreas.jpg);
+  background-size: cover;
 }
 
 .paraiba {
-    background: url(assets/bg-card-paraiba.jpg);
-    background-size: cover;
+  background: url(assets/bg-card-paraiba.jpg);
+  background-size: cover;
 }
 
 .manaus {
-    background: url(assets/bg-card-manaus.jpg);
-    background-size: cover;
+  background: url(assets/bg-card-manaus.jpg);
+  background-size: cover;
 }
 
 @media screen and (min-width: 768px) {
-    .offers-cards {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+  .offers-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
 
 @media screen and (min-width: 1024px) {
-    .card {
-        width: 420px;
-        height: 308px;
-    }
+  .card {
+    width: 420px;
+    height: 308px;
+  }
 
-    .card header h3 {
-        font-size: 48px;
-    }
+  .card header h3 {
+    font-size: 48px;
+  }
 
-    .card header h3 span {
-        font-size: 40px;
-    }
+  .card header h3 span {
+    font-size: 40px;
+  }
 }
 
 @media screen and (min-width: 1440px) {
-    .card {
-        width: 588px;
-        height: 308px;
-    }
+  .card {
+    width: 588px;
+    height: 308px;
+  }
 }
 
 @media screen and (min-width: 1920px) {
-    .offers-cards {
-        width: 1250px;
-        margin: 0 auto;
-    }
+  .offers-cards {
+    width: 1250px;
+    margin: 0 auto;
+  }
 }
