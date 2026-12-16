@@ -47,6 +47,7 @@ h1 {
 body {
     font-family: "Montserrat";
     color: var(--text-primary-color);
+    overflow-x: hidden;
 }
 
 .section-title h2 {
