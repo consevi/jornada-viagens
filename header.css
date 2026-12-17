@@ -44,7 +44,7 @@ nav {
 }
 
 .list-links li {
-  margin: 16px 0;
+  padding: 18px 0;
 }
 
 .list-links li a {
@@ -52,6 +52,10 @@ nav {
   text-decoration: none;
   font-size: 24px;
   font-weight: var(--text-weight);
+}
+
+.list-links li .packages-text-decoration {
+  text-decoration: underline;
 }
 
 @media screen and (min-width: 768px) {
