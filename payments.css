@@ -34,6 +34,35 @@
   grid-column: span 2;
 }
 
+.image-casa {
+  background: url(assets/travel-packages/gallery1-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 350px;
+  background-size: contain;
+}
+
+.image-rua {
+  background: url(assets/travel-packages/gallery2-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 350px;
+  background-size: contain;
+}
+
+.image-templo {
+  background: url(assets/travel-packages/gallery3-mobile.png);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 300px;
+  background-size: contain;
+  grid-column: span 2;
+}
+
+.payments .text-content-packages p {
+  margin-top: 20px;
+}
+
 @media screen and (min-width: 768px) {
   .payments {
     padding: 0 32px;
@@ -58,6 +87,31 @@
     background-repeat: no-repeat;
     background-size: contain;
     height: 200px;
+  }
+
+  .image-casa {
+    background: url(assets/travel-packages/gallery1-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 280px;
+    background-size: contain;
+  }
+
+  .image-rua {
+    background: url(assets/travel-packages/gallery2-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 280px;
+    background-size: contain;
+  }
+
+  .image-templo {
+    background: url(assets/travel-packages/gallery3-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 200px;
+    background-size: contain;
+    grid-column: span 2;
   }
 }
 
@@ -86,6 +140,31 @@
     background-size: contain;
     width: 100%;
     height: 280px;
+  }
+
+  .image-casa {
+    background: url(assets/travel-packages/gallery1-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 390px;
+    background-size: contain;
+  }
+
+  .image-rua {
+    background: url(assets/travel-packages/gallery2-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 390px;
+    background-size: contain;
+  }
+
+  .image-templo {
+    background: url(assets/travel-packages/gallery3-tablet.png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 280px;
+    background-size: contain;
+    grid-column: span 2;
   }
 }
 
