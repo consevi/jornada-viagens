@@ -19,17 +19,29 @@ h2 {
 }
 
 .hero-packages h1,
-.hero-packages p {
+.hero-packages p,
+.hero-contact h1,
+.hero-contact p {
   color: var(--background-primary-color);
   font-size: 22px;
 }
 
-.hero-packages p {
+.hero-packages p,
+.hero-contact p {
   padding: 10px 30px;
 }
 
-.hero-packages h1 {
+.hero-packages h1,
+.hero-contact h1 {
   font-size: 46px;
+}
+
+.hero-contact-img {
+  background: url(assets/travel-contact/bg-hero-mobile.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 400px;
 }
 
 .hero-packages-img {
@@ -40,7 +52,8 @@ h2 {
   height: 400px;
 }
 
-.hero-packages-container hr {
+.hero-packages-container hr,
+.hero-contact-container hr {
   background-color: var(--secondary-color);
   width: 150px;
   height: 4px;
@@ -48,7 +61,8 @@ h2 {
   border-radius: 5px;
 }
 
-.hero-packages-container {
+.hero-packages-container,
+.hero-contact-container {
   padding: 40px 30px;
 }
 
@@ -63,6 +77,14 @@ h2 {
     padding: 88px 60px;
     font-weight: var(--text-weight);
     font-size: 32px;
+  }
+
+  .hero-contact-img {
+    background: url(assets/travel-contact/bg-hero-tablet.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
   }
 }
 
@@ -87,13 +109,23 @@ h2 {
     height: 500px;
   }
 
-  .hero-packages-container {
+  .hero-packages-container,
+  .hero-contact-container {
     padding: 60px 60px;
   }
 
-  .hero-packages p {
+  .hero-packages p,
+  .hero-contact p {
     font-size: 24px;
     padding: 0px 60px;
     max-width: 500px;
+  }
+
+  .hero-contact-img {
+    background: url(assets/travel-contact/bg-hero-desktop.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
   }
 }
