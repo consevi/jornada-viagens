@@ -1,32 +1,32 @@
 # Jornada Viagens
 
-Projeto de um site para uma agência de viagens fictícia, desenvolvido com o objetivo de praticar e aprimorar conhecimentos em desenvolvimento Front-end.
+A website project for a fictional travel agency, developed to practice and improve front-end development skills.
 
-## 🖥️ Tecnologias utilizadas
+## 🖥️ Technologies Used
 
 - HTML5
 - CSS3
 
-## 📌 Funcionalidades e elementos
+## 📌 Features and Elements
 
-- Página inicial com ofertas da semana.
-- Categorias de pacotes de viagem.
-- Seção de destinos populares.
-- Condições de pagamento.
-- Depoimentos de clientes.
-- Página de pacotes de viagem.
-- Formulário de contato.
-- Menu de navegação responsivo.
-- Rodapé com redes sociais.
+- Homepage with weekly deals.
+- Travel package categories.
+- Popular destinations section.
+- Payment options.
+- Customer testimonials.
+- Travel packages page.
+- Contact form.
+- Responsive navigation menu.
+- Footer with social media links.
 
-## 🚀 Link do site
+## 🚀 Live Demo
 
-[🔗 Visualizar projeto](https://consevi.github.io/jornada-viagens/)
+[🔗 View Project](https://consevi.github.io/jornada-viagens/)
 
-## 📚 Objetivo
+## 📚 Purpose
 
-Projeto desenvolvido para fins de aprendizado durante o curso da Alura(https://www.alura.com.br/), com foco em estruturação de páginas, estilização, responsividade e organização de elementos utilizando HTML e CSS.
+This project was developed for educational purposes during the [Alura](https://www.alura.com.br/) course, focusing on page structure, styling, responsiveness, and element organization using HTML and CSS.
 
 ---
 
-Projeto fictício, desenvolvido sem fins comerciais.
+A fictional project developed for non-commercial purposes.
