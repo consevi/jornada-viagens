@@ -57,6 +57,13 @@ footer .img-footer-packages {
   height: 490px;
 }
 
+footer .img-footer-contact {
+  background: url(assets/travel-contact/bg-footer-mobile.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 490px;
+}
+
 @media screen and (min-width: 768px) {
   footer .img-footer {
     background: url(assets/bg-bottom-hero-desktop.png);
@@ -95,6 +102,13 @@ footer .img-footer-packages {
     background-size: cover;
     height: 500px;
   }
+
+  footer .img-footer-contact {
+    background: url(assets/travel-contact/bg-footer-tablet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+  }
 }
 
 @media screen and (min-width: 768px) {
@@ -116,6 +130,13 @@ footer .img-footer-packages {
   }
   footer .img-footer-packages {
     background: url(assets/travel-packages/japan-bg-bottom-hero-desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+  }
+
+  footer .img-footer-contact {
+    background: url(assets/travel-contact/bg-footer-desktop.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     height: 600px;
